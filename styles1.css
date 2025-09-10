@@ -1,0 +1,14 @@
+.headerfooter {
+  background-color: rgb(238, 119, 129);
+  text-align: center;
+  height: 50px;
+}
+#container {
+  display: flex;
+  background-color: rgb(226, 153, 159);
+  width: 400px;
+  height: 100px;
+  gap: 20px;
+
+}
+
